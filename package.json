@@ -1,0 +1,23 @@
+{
+  "name": "powerbi-executive-trust-monitor",
+  "version": "1.0.0",
+  "description": "Power BI Executive Trust Monitor turns Power BI signals into board-ready risk, savings, and investment decisions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "mizcausevic-dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mizcausevic-dev/powerbi-executive-trust-monitor.git"
+  },
+  "keywords": ["power-bi","bi-trust-and-reporting","kinetic-gain","executive-intelligence","risk-scoring"],
+  "bin": {
+    "powerbi-executive-trust-monitor": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
